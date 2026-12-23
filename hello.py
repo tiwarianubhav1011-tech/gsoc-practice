@@ -1,4 +1,8 @@
 def greet(name):
     return f"Hello, {name}!"
 
-print(greet("GSoC"))
+def welcome():
+    return "Welcome to GSoC 2027!"
+
+print(greet("Anubhav"))
+print(welcome())
